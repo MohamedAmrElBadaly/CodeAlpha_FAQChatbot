@@ -1,0 +1,94 @@
+﻿question,answer
+What is artificial intelligence?,"Artificial Intelligence is the field of creating systems that can perform tasks that normally require human intelligence, such as learning, reasoning, perception, and language understanding."
+What is machine learning?,Machine Learning is a branch of AI that learns patterns from data to make predictions or decisions without being explicitly programmed for every situation.
+What is deep learning?,Deep Learning is a subset of machine learning that uses multi-layer neural networks to learn complex patterns from large datasets.
+What is supervised learning?,Supervised learning trains a model using labeled examples where each input has a known correct output.
+What is unsupervised learning?,Unsupervised learning discovers hidden structures or patterns in data that has no labels.
+What is reinforcement learning?,Reinforcement learning trains an agent to make decisions using rewards for good actions and penalties for poor actions.
+What is NLP?,"Natural Language Processing helps computers understand, analyze, and generate human language."
+What is computer vision?,Computer Vision enables machines to understand and analyze visual information such as images and videos.
+What is a neural network?,A neural network is a layered machine learning model inspired by the way biological neurons are connected.
+What is a dataset?,"A dataset is a structured collection of data used for analysis, training, validation, or testing."
+What is training data?,Training data is the portion of a dataset used to teach a machine learning model.
+What is test data?,Test data is unseen data used to evaluate how well a trained model generalizes.
+What is validation data?,Validation data is used during development to tune model settings and compare alternatives before final testing.
+"What is the difference between training, validation, and test data?","Training data teaches the model, validation data helps tune and select the model, and test data provides the final unbiased evaluation."
+What is overfitting?,Overfitting occurs when a model learns the training data too closely and performs poorly on unseen data.
+How can overfitting be reduced?,"Overfitting can be reduced using more data, regularization, cross-validation, dropout, feature selection, early stopping, or a simpler model."
+What is underfitting?,Underfitting occurs when a model is too simple to capture the important patterns in the data.
+What is cross-validation?,Cross-validation evaluates a model by training and validating it on multiple different subsets of the available data.
+What is a feature?,A feature is an input variable or measurable property used by a model.
+What is a target variable?,The target variable is the output that a supervised learning model tries to predict.
+What is feature engineering?,"Feature engineering is the process of creating, transforming, or selecting useful input variables to improve model performance."
+What is data preprocessing?,"Data preprocessing includes cleaning, encoding, scaling, and transforming data before model training."
+Why is data cleaning important?,"Data cleaning improves quality by handling missing values, duplicates, errors, outliers, and inconsistent formats."
+What is normalization?,"Normalization rescales numerical values to a common range, often between zero and one."
+What is standardization?,Standardization transforms numerical values so they have approximately zero mean and unit variance.
+What is one-hot encoding?,One-hot encoding converts categorical values into separate binary columns.
+What is regression?,Regression is a supervised learning task used to predict continuous numerical values.
+What is classification?,Classification is a supervised learning task used to predict categories or classes.
+What is clustering?,Clustering is an unsupervised learning method that groups similar data points.
+What is linear regression?,Linear regression models a continuous target using a linear relationship between the input features and output.
+What is logistic regression?,Logistic regression is a classification algorithm that estimates the probability of a class.
+What is a decision tree?,A decision tree makes predictions using a sequence of rule-based splits.
+What is random forest?,Random Forest combines multiple decision trees and aggregates their predictions to improve accuracy and reduce overfitting.
+What is gradient descent?,Gradient descent is an optimization algorithm that updates model parameters to minimize a loss function.
+What is a loss function?,A loss function measures the difference between model predictions and the correct outputs.
+What is accuracy?,Accuracy is the proportion of correct predictions among all predictions.
+What is precision?,Precision measures how many predicted positive cases were actually positive.
+What is recall?,Recall measures how many actual positive cases were correctly identified.
+What is the difference between precision and recall?,"Precision focuses on the correctness of positive predictions, while recall focuses on finding as many actual positive cases as possible."
+When should I use precision?,"Precision is especially important when false positives are costly, such as incorrectly marking a legitimate email as spam."
+When should I use recall?,"Recall is especially important when false negatives are costly, such as failing to identify a serious disease."
+What is F1 score?,The F1 score is the harmonic mean of precision and recall and is useful when classes are imbalanced.
+What is a confusion matrix?,"A confusion matrix summarizes classification results using true positives, true negatives, false positives, and false negatives."
+What is mean squared error?,Mean Squared Error is the average squared difference between predicted and actual numerical values.
+What is mean absolute error?,Mean Absolute Error is the average absolute difference between predicted and actual values.
+What is R-squared?,R-squared measures how much of the variation in a target is explained by a regression model.
+What is class imbalance?,Class imbalance occurs when some target classes have far more examples than others.
+How can class imbalance be handled?,"Class imbalance can be handled using resampling, class weights, suitable evaluation metrics, or synthetic data techniques such as SMOTE."
+What is hyperparameter tuning?,Hyperparameter tuning searches for model settings that produce better validation performance.
+What is regularization?,Regularization discourages overly complex models and can reduce overfitting.
+What is L1 regularization?,L1 regularization adds the absolute values of model weights to the loss and can produce sparse models.
+What is L2 regularization?,L2 regularization adds the squared values of model weights to the loss and helps keep weights small.
+What is Python?,"Python is a popular programming language used in AI, data science, automation, and web development."
+Why is Python used in AI?,"Python is easy to read and has powerful libraries such as NumPy, Pandas, Scikit-learn, TensorFlow, and PyTorch."
+What is NumPy?,NumPy is a Python library for fast numerical computing with arrays and matrices.
+What is Pandas?,Pandas is a Python library for data manipulation and analysis using DataFrames.
+What is Scikit-learn?,"Scikit-learn provides tools for preprocessing, machine learning models, model selection, and evaluation."
+What is TensorFlow?,TensorFlow is an open-source framework for building and training machine learning and deep learning models.
+What is PyTorch?,PyTorch is an open-source deep learning framework known for flexibility and a Python-friendly development experience.
+What is Streamlit?,Streamlit is a Python framework for quickly building interactive data science and machine learning web applications.
+What is cosine similarity?,Cosine similarity measures how similar two vectors are by comparing the angle between them.
+What are embeddings?,Embeddings are numerical vector representations that capture semantic meaning.
+What is semantic search?,Semantic search retrieves results based on meaning rather than exact keyword matches.
+What is a transformer model?,A transformer is a neural network architecture based on attention mechanisms and is widely used in modern language systems.
+What is an LLM?,A Large Language Model is trained on large amounts of text to understand and generate natural language.
+What is RAG?,Retrieval-Augmented Generation combines information retrieval with a language model so responses can be grounded in external knowledge.
+What is a chatbot?,A chatbot is a software system that interacts with users through text or voice and provides automated responses.
+How does this FAQ chatbot work?,"The chatbot converts questions into vector representations, compares their similarity, and returns the best matching stored answer."
+Can this chatbot understand different wording?,Yes. Semantic search can match questions that express similar meanings even when they use different words.
+What happens if confidence is low?,"When similarity is below the confidence threshold, the chatbot asks the user to rephrase instead of returning an unreliable answer."
+Does this chatbot use an online API?,The chatbot uses a local sentence-transformer model after its initial download. It also includes a TF-IDF fallback.
+Can I add more FAQs?,Yes. Add new question-and-answer rows to faq_data.csv and restart the application.
+Can I use this chatbot for another topic?,"Yes. Replace the FAQ dataset with questions and answers about a university, company, product, hospital, or another topic."
+Is this chatbot an LLM?,No. This version is a semantic FAQ retrieval system that selects the most relevant stored answer instead of generating a new one.
+What is model deployment?,Model deployment is the process of making a trained machine learning model available for real users or applications.
+What is an API?,An API is an interface that allows software systems to communicate and exchange data.
+What is model inference?,Inference is the process of using a trained model to make predictions on new data.
+What is a pipeline in machine learning?,A machine learning pipeline connects preprocessing and modeling steps into one repeatable workflow.
+What is data leakage?,Data leakage occurs when information unavailable at prediction time improperly influences model training.
+What is an epoch?,An epoch is one complete pass through the training dataset.
+What is batch size?,Batch size is the number of training examples processed before the model updates its parameters.
+What is learning rate?,The learning rate controls how large each optimization update is during training.
+What is dropout?,Dropout is a regularization method that temporarily disables some neural network units during training.
+What is a CNN?,A Convolutional Neural Network is a deep learning architecture commonly used for image analysis.
+What is an RNN?,A Recurrent Neural Network is designed for sequential data by using information from previous steps.
+What is an LSTM?,An LSTM is a type of recurrent neural network designed to learn long-term dependencies.
+What is object detection?,Object detection identifies and locates objects in an image or video using class labels and bounding boxes.
+What is YOLO?,YOLO is a family of fast object detection models that processes an image in a single forward pass.
+What is transfer learning?,Transfer learning adapts a model trained on one task or dataset to a related new task.
+What is fine-tuning?,Fine-tuning continues training a pre-trained model on a task-specific dataset.
+What is tokenization?,"Tokenization splits text into smaller units such as words, subwords, or characters."
+What is TF-IDF?,TF-IDF represents text using word importance based on frequency within a document and across the dataset.
+What is CodeAlpha?,CodeAlpha is a software development organization that offers internship projects and practical learning opportunities in technology fields.
